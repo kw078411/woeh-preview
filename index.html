@@ -100,7 +100,7 @@ footer{background:#0f3b2e;color:#cfe0d7;font-size:15px;line-height:1.7}
 <div class="stack">
 <p class="serif" style="margin:0;font-size:22px;font-style:italic;color:#8a6a00">We Overcome Everything Holistically</p>
 <h1 class="serif">Handmade, from our hands to yours.</h1>
-<p class="lead">Jewelry, oils and herbs we make ourselves, plus the Memoir Series by Zchii Royal. Your support helps us keep showing up for our youth, young adults and elders.</p>
+<p class="lead">Jewelry and herbs we make ourselves, plus the Memoir Series by Zchii Royal. Your support helps us keep showing up for our youth, young adults and elders.</p>
 <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" href="#shop">Shop the collection</a><a class="btn ghost" href="#about">Our story</a></div>
 </div>
 <div><img data-src="shell" alt="Lava stone, jasper and shell bracelet" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:20px"></div>
@@ -154,19 +154,11 @@ footer{background:#0f3b2e;color:#cfe0d7;font-size:15px;line-height:1.7}
 <section class="wrap" style="padding-top:52px;padding-bottom:20px">
 <div class="stack" style="gap:14px">
 <h1 class="serif" id="shopTitle">Shop</h1>
-<p class="lead" style="max-width:640px">Everything here is made by hand. Bracelets, oils, herbs, and a few things we just love.</p>
+<p class="lead" style="max-width:640px">Everything here is made by hand. Bracelets, herbs, and a few things we just love.</p>
 <div class="tabs" id="tabs" style="padding-top:10px"></div>
 </div>
 </section>
 <section class="wrap" style="padding-bottom:64px"><div class="grid g3" id="products"></div></section>
-<section class="sand" id="oils"><div class="wrap sec stack" style="gap:24px">
-<h2 class="serif">Oils and herbs</h2>
-<div class="grid g3">
-<div class="card"><div class="slot">Oil photo</div><div class="row"><span class="name">[Oil name]</span><span class="price">$18</span></div></div>
-<div class="card"><div class="slot">Herb photo</div><div class="row"><span class="name">[Herb blend name]</span><span class="price">$14</span></div></div>
-<div class="card"><div class="slot">Herb photo</div><div class="row"><span class="name">[Herb blend name]</span><span class="price">$14</span></div></div>
-</div>
-</div></section>
 </div>
 
 <!-- ABOUT -->
@@ -241,7 +233,7 @@ function card(p,i,withBtn){return '<div class="card">'+(withBtn?'':'<a href="#sh
 function renderShop(){
   document.getElementById('tabs').innerHTML=['All','Jewelry','Wraps','Apparel','Books'].map(function(t){return '<button type="button" class="tab'+(t===tab?' on':'')+'" data-t="'+t+'">'+t+'</button>'}).join('');
   document.getElementById('products').innerHTML=P.map(function(p,i){return(tab==='All'||p.cat===tab)?card(p,i,true):''}).join('');
-  document.getElementById('oils').style.display=(tab==='All')?'':'none';
+  
 }
 document.getElementById('featured').innerHTML=P.filter(function(p){return p.f}).map(function(p){return card(p,0,false)}).join('');
 document.addEventListener('click',function(e){
